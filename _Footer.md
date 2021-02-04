@@ -1,0 +1,1 @@
+This is the custom footer, all info in this page is free
