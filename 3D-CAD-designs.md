@@ -11,8 +11,8 @@
 
 
 ## 2p related designs
-* Fork 
-!(https://github.com/mkrumin/wikitest/blob/main/Fork_2P.PNG)
+* Fork  
+![](https://github.com/mkrumin/wikitest/blob/main/Fork_2P.PNG)
 
 
     
