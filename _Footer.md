@@ -1,1 +1,1 @@
-This is the custom footer, all info in this page is free
+This is the custom footer, all info on this page is free
